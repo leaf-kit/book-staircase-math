@@ -1,0 +1,56 @@
+name: "계산 오류 신고"
+description: "예제나 해답의 답이 틀렸습니다"
+title: "[계산] "
+labels: ["계산 오류"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        찾아 주셔서 고맙습니다. 이 책에서 가장 급한 신고입니다.
+
+        수학책에서 계산이 틀리면 다른 모든 노력이 무의미해집니다.
+        **어디가**, **뭐라고 적혀 있고**, **무엇이 맞는지** 세 가지만 적어 주세요.
+        쪽수를 모르시면 프레임 번호나 계단참 번호만으로도 충분합니다.
+
+  - type: input
+    id: edition
+    attributes:
+      label: 어느 판인가요
+      description: "내려받은 PDF 파일 이름에 권과 판 번호가 박혀 있습니다"
+      placeholder: "staircase-math-ko-vol3-v2026.08.17"
+    validations:
+      required: true
+
+  - type: input
+    id: location
+    attributes:
+      label: 어디인가요
+      description: "쪽수, 또는 프레임 번호와 계단참 번호"
+      placeholder: "프레임 242 / 계단참 47 연습문제 10번 해답"
+    validations:
+      required: true
+
+  - type: textarea
+    id: printed
+    attributes:
+      label: 책에 적힌 답
+      description: "틀렸다고 보시는 식이나 값을 그대로 옮겨 주세요"
+      render: text
+    validations:
+      required: true
+
+  - type: textarea
+    id: correction
+    attributes:
+      label: 무엇이 맞나요
+      description: "맞는 값과, 가능하면 어떻게 나왔는지 한 줄"
+      render: text
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: checked
+    attributes:
+      label: 적기 전에
+      options:
+        - label: "최신 판에서 이미 고쳐졌는지 릴리즈 목록을 확인했습니다"

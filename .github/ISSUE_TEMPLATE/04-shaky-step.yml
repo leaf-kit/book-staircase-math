@@ -1,0 +1,50 @@
+name: "흔들리는 지점 반증"
+description: "저자가 확신 못 한다고 적어 둔 것에 답이 있습니다"
+title: "[흔들림] "
+labels: ["흔들리는 지점"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        계단참마다 「이 계단이 흔들리는 지점」이 있습니다.
+        저자가 확신하지 못하는 것 두세 개를 그대로 적어 둔 상자예요.
+        권마다 부록에 「3년 뒤 고칠 가능성이 가장 큰 설명 다섯」도 따로 모아 뒀습니다.
+
+        그중 하나에 답을 갖고 계시면 여기에 적어 주세요.
+        **「그 설명은 이렇게 하면 된다」가 이 책에서 가장 반가운 문장입니다.**
+
+  - type: input
+    id: location
+    attributes:
+      label: 어느 흔들리는 지점인가요
+      description: "계단참 번호와 몇 번째 항목인지, 또는 부록의 몇 번째인지"
+      placeholder: "계단참 47 흔들리는 지점 하나 / 3권 부록 D 첫째"
+    validations:
+      required: true
+
+  - type: textarea
+    id: current
+    attributes:
+      label: 책이 뭐라고 적어 뒀나요
+      description: "해당 문장을 그대로 옮겨 주세요"
+      render: text
+    validations:
+      required: true
+
+  - type: textarea
+    id: answer
+    attributes:
+      label: 어떻게 하면 되나요
+      description: |
+        칸을 어디에 끼워 넣어야 하는지, 어떤 설명으로 바꿔야 하는지,
+        무엇을 딛고 서면 되는지. 프레임 번호로 적어 주시면 가장 좋습니다.
+    validations:
+      required: true
+
+  - type: textarea
+    id: cost
+    attributes:
+      label: 칸이 몇 개나 더 필요할까요
+      description: "이 책은 한 칸 원칙을 지킵니다. 새 개념을 몇 칸에 나눠 놓아야 하는지 짐작이 있으시면 적어 주세요"
+    validations:
+      required: false

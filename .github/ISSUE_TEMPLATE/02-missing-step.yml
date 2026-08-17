@@ -1,0 +1,57 @@
+name: "빠진 칸 제보"
+description: "설명을 따라가다 막혔습니다"
+title: "[빠진 칸] "
+labels: ["빠진 칸"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **이 책에서 가장 값진 신고입니다.**
+
+        계산이 틀린 건 고치면 그만인데, 설명을 따라가다 막혔다는 건
+        계단 한 칸이 빠져 있다는 뜻이거든요. 그게 이 책이 통째로 하려는 일이고,
+        저 혼자서는 못 찾는 자리이기도 합니다.
+
+        **어느 프레임에서 막혔는지만 적어 주셔도 됩니다.**
+        무엇이 안 풀렸는지 설명하기 어려우셔도 괜찮습니다. 그것 자체가 신호예요.
+
+  - type: input
+    id: edition
+    attributes:
+      label: 어느 판인가요
+      placeholder: "staircase-math-ko-vol1-v2026.08.17"
+    validations:
+      required: false
+
+  - type: input
+    id: location
+    attributes:
+      label: 어디에서 막히셨나요
+      description: "프레임 번호나 계단참 번호. 쪽수도 좋습니다"
+      placeholder: "프레임 78 / 계단참 13"
+    validations:
+      required: true
+
+  - type: textarea
+    id: stuck
+    attributes:
+      label: 무엇이 안 넘어갔나요
+      description: |
+        "여기서 갑자기 튀어나온 것 같다", "앞에서 이걸 배운 기억이 없다",
+        "읽히긴 하는데 왜 그런지는 모르겠다" 같은 말이면 충분합니다.
+      placeholder: "뒤집어 곱한다는 건 알겠는데, 왜 그래도 되는지가 안 잡힙니다."
+    validations:
+      required: true
+
+  - type: dropdown
+    id: kind
+    attributes:
+      label: 굳이 고르자면 어느 쪽인가요
+      options:
+        - "앞에서 안 배운 것이 갑자기 나왔다"
+        - "설명은 읽히는데 왜 그런지 모르겠다"
+        - "용어를 모르겠다"
+        - "예제가 본문과 안 이어진다"
+        - "잘 모르겠다"
+    validations:
+      required: false

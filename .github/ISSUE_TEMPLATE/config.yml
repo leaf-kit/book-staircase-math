@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: 지난 판 내려받기
+    url: https://github.com/leaf-kit/book-staircase-math/releases
+    about: 신고하기 전에 최신 판에서 이미 고쳐졌는지 확인해 주세요. 판 번호는 내려받은 파일 이름에 박혀 있습니다.
+  - name: 세 권의 계단 지도
+    url: https://github.com/leaf-kit/book-staircase-math/blob/main/README.md
+    about: 어느 칸이 어느 권 어느 층에 있는지 한눈에 봅니다. 프레임 번호를 적기 전에 여기서 찾으세요.
